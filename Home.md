@@ -11,4 +11,19 @@ Here we will be listing the different paradigms to accomplish each of the basic 
 OK, I know this is simple, that's why this is put the first one.
 
 - **Advantages**: It's very simple. 
-- **Drawbacks**: The odometry part will be a disaster. It looks like the most uncertain method to establish the location of the robot. Not only it's odometry (so inaccurate per se), but it even bumps, which will make things impossible to get the location. 
+- **Drawbacks**: The *Odometry* part will be a disaster. It looks like the most uncertain method to establish the location of the robot. Not only it's odometry (so inaccurate per se), but it even bumps, which will make things impossible to get the location. 
+
+
+## Cell map
+
+The idea is to distribute the map in square cells with defined dimensions. 
+We have to options: 
+a) Define the dimensions of the cell matrix before.
+b) Enlarge the cell matrix as cells are discovered.
+
+1. **Roaming**. The robot will advance cell by cell until it bumps. Then it will turn in place to check if there is a free adjacent cell. The robot has to know if this cell is the left one, the right one or the back one.
+2. **Odometry**. The robot will be driving onward cell by cell, so we can just count how many cells it has passed through.
+3. **Mapping**. The ultrasonic sensor will be pointing to the right side of the robot, so it could check if the right cell is free or if it is occupied by an obstacle. In the last case, it will sabe the cell.
+
+- **Advantages**: It seems accurate in theory.
+- **Disadvantages**: It could be difficult to code. Or maybe it takes a lot of computation for the CPU. No idea.
