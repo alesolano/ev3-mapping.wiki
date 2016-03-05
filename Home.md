@@ -22,13 +22,17 @@ The idea is to distribute the map in a grid of square cells with defined dimensi
 2. **Odometry**. The robot will be driving onward cell by cell, so we can just count how many cells it has passed through.
 3. **Mapping**. The ultrasonic sensor will be pointing to the right side of the robot, so it could check if the right cell is free or if it is occupied by an obstacle. In the last case, it will sabe the cell.
 
+Hmmm, it might work.
+
 - **Advantages**: It seems accurate in theory.
 - **Disadvantages**: It could be difficult to code. Or maybe it takes a lot of computation for the CPU. No idea.
 
 Dilemma of the grid size:
-a) Define the dimensions of the grid (cell matrix) before.
-b) Enlarge the grid, adding new cells as they are discovered.
+
+1. Define the dimensions of the grid (cell matrix) before.
+2. Enlarge the grid, adding new cells as they are discovered.
 
 Dilemma of the occupancy certainty:
-a) Set cells with binary occupancy (empty/occupied flags).
-b) Use the science of uncertainty.
+
+1. Set cells with binary occupancy (empty/occupied flags).
+2. Don't trust the measurements using the science of uncertainty.
