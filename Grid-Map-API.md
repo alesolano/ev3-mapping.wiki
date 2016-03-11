@@ -1,4 +1,5 @@
 Here we define the classes and functions that we'll be using in the project.
+You know, if you have any suggestion, just post an issue!
 
 ##DiffRobot##
 Inputs: 
