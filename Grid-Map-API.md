@@ -19,7 +19,7 @@ Methods:
 - move([distance, angle])
 
 ##EXPLOR3R##
-Child class of DiffRobot
+Child class of DiffRobot.
 Set diameter of the wheels to 5.5 cm and distance between wheels to 14.0 cm.
 
 Inputs: 
