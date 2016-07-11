@@ -44,7 +44,7 @@ Methods:
 - next_cell_prediction()
 - exploration()
 
-###Exploration()###
+###exploration()###
 Pseudocode:
 ```python
 while 1:
