@@ -15,7 +15,7 @@
 
 **Advantages**: Only a few bumps. A lot of parallel driving, so the outline of the walls should be well-measured.
 
-**Drawbacks**: Easy to get lost when the robot is in the middle. So, bad for middle obstacles.
+**Drawbacks**: Easy to get lost when the robot is driving by the center of the map. So, bad for detecting random obstacles.
 
 ###Bumper vs Color sensor
 
