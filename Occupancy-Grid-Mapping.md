@@ -1,6 +1,8 @@
 ##Dilemmas
 
 ###Exploration route
+These are two possible routes to accomplish the exploration of the room. I assume here that the **ultrasonic sensor is always looking to the right**, while the robot is driving forwards.
+But maybe that is a crazy idea and I should put the ultrasonic sensor back to its original position, looking at the front.
 ####Up-Down
 
 ![](https://s31.postimg.org/8cok6lql7/up_down.png)
